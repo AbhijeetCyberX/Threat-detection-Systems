@@ -26,18 +26,7 @@ Data & Security Tooling: PostgreSQL, MongoDB, Redis, pytest, bandit, cargo test
 
 Project Structure
 
-project K-391/
-├── backend/
-│   ├── app/
-│   │   ├── db/
-│   │   ├── models/
-│   │   ├── routes/
-│   │   └── services/
-│   └── requirements.txt
-├── frontend/
-├── rust_engine/
-├── scripts/
-└── security_tests/
+<img width="496" height="618" alt="image" src="https://github.com/user-attachments/assets/75b8c6a0-0553-4e71-98a4-6024c039a526" />
 
 
 Running the Project
